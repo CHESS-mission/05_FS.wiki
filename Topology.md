@@ -1,5 +1,8 @@
-**_[WorkInProgress]_**
-[TODO: Clear explanation on current implementation progress]
+`WorkInProgress`
+
+> TODO
+> * Clear explanation on current implementation progress
+> * Explain components roles
 
 ## F' Reference topology
 
@@ -33,7 +36,7 @@ The following diagram presents the full CHESS Topology thought for the final fli
 
 ### PUS support 
 
-Current flight software can be run with or without PUS support. Previous diagrams do not presents PUS usage. When enabled, the connection between the GroundInterface component and the TlmChan & ActiveLogger components slighty differs. 
+Current flight software can be run with or without PUS support. Previous diagrams do not present PUS usage. When enabled, the connection between the GroundInterface component and the TlmChan & ActiveLogger components slighty differs. Furthermore, a PUS stack is added in the GroundInterface and the TlmChan component.
 
 ![FS - F' topology - PUS VS GDS](https://github.com/CHESS-mission/05_FS/blob/master/doc/img/Topology-PUS.png)
 
