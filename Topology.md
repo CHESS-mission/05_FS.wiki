@@ -3,6 +3,7 @@
 > TODO
 > * Clear explanation on current implementation progress
 > * Explain components roles
+> * Explain [Project & Deployment](thttps://nasa.github.io/fprime/UsersGuide/user/proj-dep.html)
 
 ## F' Reference topology
 
