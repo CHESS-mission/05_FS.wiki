@@ -13,8 +13,8 @@ Check the [F' Getting started tutorial](https://nasa.github.io/fprime/Tutorials/
 
 Orange components are the ones added during [F' tutorials](https://nasa.github.io/fprime/Tutorials/README.html): [Math tutorial](https://nasa.github.io/fprime/Tutorials/MathComponent/Tutorial.html) and [Gps tutorial](https://nasa.github.io/fprime/Tutorials/GpsTutorial/Tutorial.html).
 
-![FS - F' topology - Ref](https://github.com/CHESS-mission/05_FS/blob/master/doc/img/Topology-Ref.png)
-*Click [here](https://raw.githubusercontent.com/CHESS-mission/05_FS/master/doc/img/Topology-Ref.svg) for a better resolution (SVG)*
+![FS - F' topology - Ref](img/Topology-Ref.png)
+*Click [here](img/Topology-Ref.svg) for a better resolution (SVG)*
 
 ## CHESS FS Topology
 
@@ -24,22 +24,22 @@ The CHESS Topology is based on the Ref one. Each payload is handled by a F' comp
 
 **At this day, only the EPS and ADCS components have been implemented. Their corresponding drivers are over IP in order to connect them to software simulators.**
 
-![FS - F' topology - overview](https://github.com/CHESS-mission/05_FS/blob/master/doc/img/Topology-Overview.png)
-*Click [here](https://raw.githubusercontent.com/CHESS-mission/05_FS/master/doc/img/Topology-Overview.svg) for a better resolution (SVG)*
+![FS - F' topology - overview](img/Topology-Overview.png)
+*Click [here](img/Topology-Overview.svg) for a better resolution (SVG)*
 
 ### Full topology
 
 The following diagram presents the full CHESS Topology thought for the final flight software implementation. 
 
-![FS - F' topology - CHESS](https://github.com/CHESS-mission/05_FS/blob/master/doc/img/Topology-CHESS.png)
-*Click [here](https://raw.githubusercontent.com/CHESS-mission/05_FS/master/doc/img/Topology-CHESS.svg) for a better resolution (SVG)*
+![FS - F' topology - CHESS](img/Topology-CHESS.png)
+*Click [here](img/Topology-CHESS.svg) for a better resolution (SVG)*
 
 
 ### PUS support 
 
 Current flight software can be run with or without PUS support. Previous diagrams do not present PUS usage. When enabled, the connection between the GroundInterface component and the TlmChan & ActiveLogger components slighty differs. Furthermore, a PUS stack is added in the GroundInterface and the TlmChan component.
 
-![FS - F' topology - PUS VS GDS](https://github.com/CHESS-mission/05_FS/blob/master/doc/img/Topology-PUS.png)
+![FS - F' topology - PUS VS GDS](img/Topology-PUS.png)
 
-*Click [here](https://raw.githubusercontent.com/CHESS-mission/05_FS/master/doc/img/Topology-PUS.svg) for a better resolution (SVG)*
+*Click [here](img/Topology-PUS.svg) for a better resolution (SVG)*
 
